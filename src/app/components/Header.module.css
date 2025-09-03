@@ -1,0 +1,81 @@
+.header {
+  background-color: black;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 16px;
+}
+.header1 {
+  background-color:rgba(0, 0, 0, 0.25); ;
+  color: #5f6368 ;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 16px 80px ;
+}
+
+.left {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.logo {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.redDot {
+  color: red;
+}
+
+.nav {
+  display: flex;
+  gap: 24px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.liveDot {
+  margin-left: 4px;
+  color: red;
+}
+
+.beeps {
+  position: relative;
+}
+
+.newBadge {
+  position: absolute;
+  top: -12px;
+  right: -24px;
+  background: red;
+  font-size: 10px;
+  padding: 2px 4px;
+  border-radius: 4px;
+}
+
+.right {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.iconButton {
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: white;
+}
+
+.weather {
+  display: flex;
+  align-items: center;
+  font-size: 14px;
+  gap: 4px;
+}
+
+.temp {
+  color: lightblue;
+}

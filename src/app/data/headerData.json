@@ -1,0 +1,12 @@
+[
+  { "label": "Live TV", "url": "#", "badge": "●", "badgeColor": "red" },
+  { "label": "Latest", "url": "#" },
+  { "label": "India ▾", "url": "#" },
+  { "label": "World", "url": "#" },
+  { "label": "Videos", "url": "#" },
+  { "label": "Opinion", "url": "#" },
+  { "label": "Cities ▾", "url": "#" },
+  { "label": "Beeps", "url": "#", "new": true },
+  { "label": "Auto", "url": "#" },
+  { "label": "Education ▾", "url": "#" }
+]
